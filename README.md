@@ -39,4 +39,4 @@ class Manal:
 
 ### Contact
 
-[Portfolio](https://portfolio-seven-taupe-27.vercel.app) · [LinkedIn](https://www.linkedin.com/in/manal-farouqi-3b8097229/) · [Email](mailto:farouqimanal@gmail.com) · [GitHub](https://github.com/manalfarouq)
+[Portfolio](https://manalfarouqi.com) · [LinkedIn](https://www.linkedin.com/in/manal-farouqi/) · [Email](mailto:farouqimanal@gmail.com) · [GitHub](https://github.com/manalfarouq)
