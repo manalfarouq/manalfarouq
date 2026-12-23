@@ -1,42 +1,48 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Manal+FAROUQI;AI+%26+Data+Engineer+%7C+Agadir%2C+Morocco;Machine+Learning+%E2%80%A2+NLP+%E2%80%A2+RAG+%E2%80%A2+Computer+Vision;From+modeling+to+production+%F0%9F%9A%80" alt="Typing SVG" />
+<a href="https://manalfarouqi.com/en/"><picture><source media="(max-width: 1011px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="846" alt="Manal Farouqi, artificial intelligence and data science developer in Agadir, Morocco. Open to opportunities in AI and data. Pixel art: Manal types at the desk, at night, by the light of the screen."></picture></a>
 
-![Snake animation](https://raw.githubusercontent.com/manalfarouq/manalfarouq/output/github-contribution-grid-snake-dark.svg)
-
+**[Portfolio](https://manalfarouqi.com/en/)** &nbsp;·&nbsp; **[CV](https://manalfarouqi.com/cv-farouqi-manal.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/manal-farouqi/)** &nbsp;·&nbsp; **[Email](mailto:farouqimanal@gmail.com)**
 </div>
 
-```python
-class Manal:
-    role = "AI & Data Engineer"
-    location = "Agadir, Morocco"
-    focus = ["Machine Learning", "NLP", "RAG", "Computer Vision"]
-    stack = ["Python", "FastAPI", "React", "Docker", "Azure"]
-    now = "Building AI agents and production data systems"
-```
+I build systems that see, that read and that answer. My job is to bring them into focus.
 
-### Languages & Tools
+Right now I am an intern in full-stack and AI development at Quanta International, and I am studying for a Master's in Data Analysis and AI at Ibn Zohr University.
 
-[![Languages](https://skillicons.dev/icons?i=python,js,kotlin,java,html,css,react,nextjs,tailwind,fastapi,django,spring&perline=12)](https://skillicons.dev)
-
-[![AI & ML](https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,pytorch,pytest&perline=12)](https://skillicons.dev)
-
-[![DevOps & Cloud](https://skillicons.dev/icons?i=docker,azure,github,git,linux,postgres,mysql,postman,figma,vscode,githubactions&perline=12)](https://skillicons.dev)
-
-### Selected work
-
-- **[F1 Live AI Commentator](https://github.com/manalfarouq/f1-live-ai-commentator)** — Computer vision, race predictions, and multi-agent LLM commentary in real time.
-- **[HR Pulse AI](https://github.com/manalfarouq/hr-pulse-ai)** — Job analysis platform with Azure AI NER, FastAPI, Terraform, Docker, and CI/CD.
-- **[RAG IT Assistant](https://github.com/manalfarouq/RAG-IT-Assistant)** — Retrieval-augmented assistant over internal IT procedures.
-- **[Facial Emotion Detection](https://github.com/manalfarouq/Detection-d-Emotions-Faciales-)** — CNN + OpenCV emotion detection served through FastAPI and PostgreSQL.
-
-### GitHub
+### Projects
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=manalfarouq&show_icons=true&hide_rank=true&hide=contribs&title_color=A78BFA&text_color=e6edf3&icon_color=A78BFA&bg_color=0d1117&hide_border=true" alt="GitHub stats for manalfarouq" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=manalfarouq&layout=compact&langs_count=6&title_color=A78BFA&text_color=e6edf3&bg_color=0d1117&hide_border=true&exclude_repo=Beauty-Secret" alt="Top languages for manalfarouq" />
+
+<a href="https://github.com/manalfarouq/f1-live-ai-commentator"><picture><source media="(max-width: 1011px)" srcset="assets/f1.svg"><img src="assets/f1-wide.svg" width="830" alt="F1 Live AI Commentator. Give it a race video: it spots the flags, reads the TV graphics and comments. A second model predicts where each driver will finish, with an average error of 1.31 places on seasons it never saw."></picture></a>
+
+<a href="https://github.com/manalfarouq/Detection-d-Emotions-Faciales-"><img src="assets/emotions.svg" width="412" alt="Facial Emotion Detection. Finds a face and sorts its expression into one of 7 emotions. 65.4% right on images it had never seen."></a>
+<a href="https://github.com/manalfarouq/hr-pulse-ai"><img src="assets/hr-pulse.svg" width="412" alt="HR Pulse AI. Cleans job ads and extracts the skills they ask for with Azure AI Language. 672 ads cleaned, 100 sent to extraction."></a>
+<a href="https://github.com/manalfarouq/llm-service-orchestration"><img src="assets/orchestration.svg" width="412" alt="LLM Service Orchestration. A language model proposes, a person decides. A team of three. 25 good tool choices out of 30, measured by the team."></a>
+<a href="https://github.com/manalfarouq/Sentiment-analysis-frontend"><img src="assets/zoroxp.svg" width="412" alt="ZoroXP. Tells whether a text is positive, neutral or negative, in a Windows XP window. Next.js, FastAPI and multilingual BERT."></a>
 </div>
 
-### Contact
+LLM Service Orchestration was built with Doha Mounazil, who led the team, and Zakaria Maghouri. I took care of the data, the sales, stock and catalogue services, and the interfaces.
 
-[Portfolio](https://manalfarouqi.com) · [LinkedIn](https://www.linkedin.com/in/manal-farouqi/) · [Email](mailto:farouqimanal@gmail.com) · [GitHub](https://github.com/manalfarouq)
+Also on this profile: [RAG IT Assistant](https://github.com/manalfarouq/RAG-IT-Assistant), which answers IT support questions from a handbook.
+
+### On my shelf
+
+<img src="assets/shelf.svg" width="340" align="right" alt="Six books on a shelf, next to a small plant">
+
+**Machine learning**<br>TensorFlow, Keras, Scikit-learn, LightGBM
+
+**Vision**<br>YOLOv8, OpenCV, EasyOCR
+
+**Generative AI**<br>RAG, LangChain, Gemini API, ChromaDB, Hugging Face
+
+**Web and APIs**<br>FastAPI, React, Next.js, Tailwind CSS
+
+**Cloud**<br>Azure, Docker, Terraform, Airflow, Vercel, CI/CD
+
+**Code and data**<br>Python, SQL, TypeScript, Java, PostgreSQL
+
+### A year of code
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manalfarouq/manalfarouq/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/manalfarouq/manalfarouq/output/github-contribution-grid-snake.svg" alt="My contributions over the last year, eaten one by one by a snake"></picture>
+
+<a href="https://manalfarouqi.com/en/#contact"><picture><source media="(max-width: 1011px)" srcset="assets/letter-phone.svg"><img src="assets/letter.svg" alt="Hello Manal, I would like to talk about your project, a job, a question… Write a letter."></picture></a>
