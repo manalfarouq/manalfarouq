@@ -1,0 +1,38 @@
+name: Light the city
+
+# Redraws the city and the snake in assets/ from the contribution calendar.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+  push:
+    paths: ["city/**", ".github/workflows/city.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw
+        run: python3 city/city.py "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Let the snake out
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?color_snake=#A63749&color_dots=#EFE6EA,#D9C3D6,#B08BB5,#7D5590,#4A2F60
+            assets/snake-dark.svg?color_snake=#81BCE6&color_dots=#2A1440,#6B2A48,#A63749,#D68A86,#F3EDE5
+      - name: Save what changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Light the city"
+          git push

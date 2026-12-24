@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Manal+FAROUQI;AI+%26+Data+Engineer+%7C+Agadir%2C+Morocco;Machine+Learning+%E2%80%A2+NLP+%E2%80%A2+RAG+%E2%80%A2+Computer+Vision;From+modeling+to+production+%F0%9F%9A%80" alt="Typing SVG" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg"><img src="assets/hello-light.svg" width="700" alt="Hi, I'm Manal Farouqi. AI & Data Engineer in Agadir, Morocco. Machine Learning, NLP, RAG, Computer Vision. From modeling to production."></picture>
 
-![Snake animation](https://raw.githubusercontent.com/manalfarouq/manalfarouq/output/github-contribution-grid-snake-dark.svg)
+<picture><source media="(max-width: 1011px)" srcset="assets/city-phone.svg"><img src="assets/city.svg" width="846" alt="Pixel art: Manal types at her desk on a roof, at night, in front of a city whose lit windows are the days she contributed on GitHub"></picture>
+
+<sub>My last twelve months on GitHub: a building is a month, a window is a day, and the light is on when I contributed. [How it is drawn](city/city.py)</sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" alt="A snake eats my contributions of the year"></picture>
 
 </div>
 
@@ -12,31 +16,36 @@ class Manal:
     location = "Agadir, Morocco"
     focus = ["Machine Learning", "NLP", "RAG", "Computer Vision"]
     stack = ["Python", "FastAPI", "React", "Docker", "Azure"]
-    now = "Building AI agents and production data systems"
+    now = "Full-stack & AI intern at Quanta International"
+    studies = "Master's in Data Analysis & AI, Ibn Zohr University"
+
+    def trust(self, score):
+        return score.on_unseen_data and not score.too_good_to_be_true
 ```
 
 ### Languages & Tools
 
-[![Languages](https://skillicons.dev/icons?i=python,js,kotlin,java,html,css,react,nextjs,tailwind,fastapi,django,spring&perline=12)](https://skillicons.dev)
+![Python, JavaScript, TypeScript, Kotlin, Java, HTML, CSS, React, Next.js, Tailwind CSS, FastAPI, Django, Spring](assets/tools-code.svg)
 
-[![AI & ML](https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,pytorch,pytest&perline=12)](https://skillicons.dev)
+![TensorFlow, scikit-learn, OpenCV, PyTorch](assets/tools-ai.svg)
 
-[![DevOps & Cloud](https://skillicons.dev/icons?i=docker,azure,github,git,linux,postgres,mysql,postman,figma,vscode,githubactions&perline=12)](https://skillicons.dev)
+![Docker, Azure, Terraform, GitHub, GitHub Actions, Git, Linux, PostgreSQL, MySQL, Postman, Figma, VS Code](assets/tools-cloud.svg)
 
 ### Selected work
 
-- **[F1 Live AI Commentator](https://github.com/manalfarouq/f1-live-ai-commentator)** — Computer vision, race predictions, and multi-agent LLM commentary in real time.
-- **[HR Pulse AI](https://github.com/manalfarouq/hr-pulse-ai)** — Job analysis platform with Azure AI NER, FastAPI, Terraform, Docker, and CI/CD.
-- **[RAG IT Assistant](https://github.com/manalfarouq/RAG-IT-Assistant)** — Retrieval-augmented assistant over internal IT procedures.
-- **[Facial Emotion Detection](https://github.com/manalfarouq/Detection-d-Emotions-Faciales-)** — CNN + OpenCV emotion detection served through FastAPI and PostgreSQL.
+- **[F1 Live AI Commentator](https://github.com/manalfarouq/f1-live-ai-commentator)**: comments on a race video in four styles, and predicts where each driver finishes: 1.31 places off on average for those who do, on seasons it never saw.<br>Open first: [`train_model1.ipynb`](https://github.com/manalfarouq/f1-live-ai-commentator/blob/main/notebooks/train_model1.ipynb)
+- **[Facial Emotion Detection](https://github.com/manalfarouq/Detection-d-Emotions-Faciales-)**: CNN and OpenCV, served through FastAPI and PostgreSQL. The notebook says 93%, but many images were in both sets: on unseen ones it is 65.4%.<br>Open first: [`train_cnn.ipynb`](https://github.com/manalfarouq/Detection-d-Emotions-Faciales-/blob/main/notebooks/train_cnn.ipynb)
+- **[HR Pulse AI](https://github.com/manalfarouq/hr-pulse-ai)**: cleans job ads and extracts the skills they ask for, with Azure AI Language, Azure SQL, FastAPI and Docker.<br>Open first: [`ner_service.py`](https://github.com/manalfarouq/hr-pulse-ai/blob/main/backend/app/services/ner_service.py)
+- **[LLM Service Orchestration](https://github.com/manalfarouq/llm-service-orchestration)**: a language model proposes, a person decides. Built with Doha Mounazil, who led the team, and Zakaria Maghouri. I wrote the data part, the sales, stock and catalogue services, and the interfaces.<br>Open first: [`decisions.py`](https://github.com/manalfarouq/llm-service-orchestration/blob/main/services/catalog/decisions.py)
+- **[RAG IT Assistant](https://github.com/manalfarouq/RAG-IT-Assistant)**: answers IT support questions from a handbook, with ChromaDB and FastAPI.<br>Open first: [`pipeline.py`](https://github.com/manalfarouq/RAG-IT-Assistant/blob/main/app/rag/pipeline.py)
 
 ### GitHub
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=manalfarouq&show_icons=true&hide_rank=true&hide=contribs&title_color=A78BFA&text_color=e6edf3&icon_color=A78BFA&bg_color=0d1117&hide_border=true" alt="GitHub stats for manalfarouq" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=manalfarouq&layout=compact&langs_count=6&title_color=A78BFA&text_color=e6edf3&bg_color=0d1117&hide_border=true&exclude_repo=Beauty-Secret" alt="Top languages for manalfarouq" />
+  <img src="https://github-stats-extended.vercel.app/api?username=manalfarouq&show_icons=true&hide_rank=true&hide=contribs&title_color=D98B3A&text_color=F3EDE5&icon_color=81BCE6&bg_color=140124&hide_border=true" alt="GitHub stats for manalfarouq">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=manalfarouq&layout=compact&langs_count=6&title_color=D98B3A&text_color=F3EDE5&bg_color=140124&hide_border=true&exclude_repo=Beauty-Secret" alt="Top languages for manalfarouq">
 </div>
 
 ### Contact
 
-[Portfolio](https://manalfarouqi.com) · [LinkedIn](https://www.linkedin.com/in/manal-farouqi/) · [Email](mailto:farouqimanal@gmail.com) · [GitHub](https://github.com/manalfarouq)
+[Portfolio](https://manalfarouqi.com/en/) · [CV](https://manalfarouqi.com/cv-farouqi-manal.pdf) · [LinkedIn](https://www.linkedin.com/in/manal-farouqi/) · [Email](mailto:farouqimanal@gmail.com)
