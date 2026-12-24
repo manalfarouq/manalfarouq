@@ -4,8 +4,6 @@
 
 <picture><source media="(max-width: 1011px)" srcset="assets/city-phone.svg"><img src="assets/city.svg" width="846" alt="Pixel art: Manal types at her desk on a roof, at night, in front of a city whose lit windows are the days she contributed on GitHub"></picture>
 
-<sub>My last twelve months on GitHub: a building is a month, a window is a day, and the light is on when I contributed. [How it is drawn](city/city.py)</sub>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" alt="A snake eats my contributions of the year"></picture>
 
 </div>
