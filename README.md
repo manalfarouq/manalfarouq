@@ -14,7 +14,6 @@ class Manal:
     location = "Agadir, Morocco"
     focus = ["Machine Learning", "NLP", "RAG", "Computer Vision"]
     stack = ["Python", "FastAPI", "React", "Docker", "Azure"]
-    now = "Full-stack & AI intern at Quanta International"
     studies = "Master's in Data Analysis & AI, Ibn Zohr University"
 
     def trust(self, score):
