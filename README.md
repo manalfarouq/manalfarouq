@@ -6,7 +6,7 @@
 
 <sub>My last twelve months on GitHub: a building is a month, a window is a day, and the light is on when I contributed. [How it is drawn](city/city.py)</sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manalfarouq/manalfarouq/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/manalfarouq/manalfarouq/output/github-contribution-grid-snake.svg" alt="A snake eats my contributions of the year"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" alt="A snake eats my contributions of the year"></picture>
 
 </div>
 
