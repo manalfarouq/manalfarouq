@@ -35,6 +35,7 @@ class Manal:
 - **[HR Pulse AI](https://github.com/manalfarouq/hr-pulse-ai)**: cleans job ads and extracts the skills they ask for, with Azure AI Language, Azure SQL, FastAPI and Docker.<br>Open first: [`ner_service.py`](https://github.com/manalfarouq/hr-pulse-ai/blob/main/backend/app/services/ner_service.py)
 - **[LLM Service Orchestration](https://github.com/manalfarouq/llm-service-orchestration)**: a language model proposes, a person decides. Built with Doha Mounazil, who led the team, and Zakaria Maghouri. I wrote the data part, the sales, stock and catalogue services, and the interfaces.<br>Open first: [`decisions.py`](https://github.com/manalfarouq/llm-service-orchestration/blob/main/services/catalog/decisions.py)
 - **[RAG IT Assistant](https://github.com/manalfarouq/RAG-IT-Assistant)**: answers IT support questions from a handbook, with ChromaDB and FastAPI.<br>Open first: [`pipeline.py`](https://github.com/manalfarouq/RAG-IT-Assistant/blob/main/app/rag/pipeline.py)
+- **[SEO Expert](https://github.com/manalfarouq/seo-expert)**: a skill for Claude Code that audits a site for Google Search without changing it. Every finding points to its evidence, and what is missing is reported as unverified, not estimated.<br>Open first: [`SKILL.md`](https://github.com/manalfarouq/seo-expert/blob/main/skills/seo-expert/SKILL.md)
 
 ### GitHub
 
